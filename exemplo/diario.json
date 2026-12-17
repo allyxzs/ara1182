@@ -1,0 +1,62 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-12",
+      "title": "First quiet morning",
+      "mood": 2,
+      "tags": [
+        "home",
+        "morning"
+      ],
+      "words": 180
+    },
+    {
+      "date": "2026-12-13",
+      "title": "A song on the radio",
+      "mood": 2,
+      "tags": [
+        "music"
+      ],
+      "words": 320
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Soup like hers",
+      "mood": 3,
+      "tags": [
+        "food",
+        "home"
+      ],
+      "words": 260
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Hard afternoon",
+      "mood": 1,
+      "tags": [
+        "work"
+      ],
+      "words": 140
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Walk by the river",
+      "mood": 3,
+      "tags": [
+        "walk",
+        "nature"
+      ],
+      "words": 410
+    },
+    {
+      "date": "2026-12-17",
+      "title": "The kitchen light",
+      "mood": 3,
+      "tags": [
+        "home",
+        "morning"
+      ],
+      "words": 240
+    }
+  ]
+}
